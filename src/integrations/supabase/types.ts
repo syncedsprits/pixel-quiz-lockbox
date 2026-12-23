@@ -37,6 +37,7 @@ export type Database = {
           token_hash: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           approval_decided_at?: string | null
           approval_requested_at?: string | null
@@ -95,6 +96,7 @@ export type Database = {
           project_id: string
           source_version: string
         }
+        ComputedFields: never
         Insert: {
           chunk_index: number
           content: string
@@ -137,6 +139,7 @@ export type Database = {
           uploaded_by: string
           uploader_email: string | null
         }
+        ComputedFields: never
         Insert: {
           category: string
           created_at?: string
@@ -180,6 +183,7 @@ export type Database = {
           updated_at: string
           updated_by: string
         }
+        ComputedFields: never
         Insert: {
           display_name: string
           email: string
